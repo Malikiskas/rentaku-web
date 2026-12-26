@@ -17,11 +17,14 @@
 
 <h2>Data yang tersimpan saat aplikasi dipakai</h2>
 <ul>
-<li><strong>Player:</strong> rental yang kamu ikuti, sesi main, saldo waktu, pesanan jajanan, dan pembayaran yang dicatat operator.</li>
+<li><strong>Player:</strong> rental yang kamu ikuti, sesi main, saldo waktu, booking, pesanan jajanan, dan pembayaran.</li>
 <li><strong>Tamu tanpa akun:</strong> nama dan nomor HP, kalau diberikan ke operator. Keduanya tidak wajib.</li>
 <li><strong>Owner dan operator:</strong> data rental, daftar staf, kasir, dan catatan siapa yang mengubah atau membatalkan transaksi.</li>
 </ul>
-<p>Rentaku tidak menyimpan nomor kartu atau data rekening. Pembayaran terjadi langsung di rental.</p>
+
+<h2>Pembayaran booking</h2>
+<p>Booking bisa dibayar dengan QRIS lewat Midtrans, memakai akun Midtrans milik rental. Uangnya langsung ke rental, tidak lewat Rentaku. Kepada Midtrans kami hanya mengirim nomor transaksi, jumlah, dan batas waktunya, tanpa nama atau emailmu. Yang kami simpan adalah nomor transaksi, jumlah, waktu, dan statusnya. Kami tidak menerima nomor rekening, nomor kartu, atau PIN yang kamu pakai untuk membayar.</p>
+<p>Kalau rental membatalkan booking dan kamu memilih uang kembali, kami menyimpan bank atau e-wallet, nomor, dan nama penerima yang kamu isi. Data ini hanya dilihat owner rental itu dan dihapus begitu ia menandai uangnya sudah ditransfer.</p>
 
 <h2>Kamera</h2>
 <p>Kamera hanya dipakai untuk memindai QR. Gambarnya tidak disimpan dan tidak dikirim.</p>
@@ -36,10 +39,10 @@
 <p>Kami tidak menjual data dan tidak memakainya untuk iklan.</p>
 
 <h2>Tempat penyimpanan</h2>
-<p>Data disimpan di Supabase, layanan database yang kami pakai, di server Singapura. Login dijalankan oleh Google dan Supabase. Data dikirim lewat sambungan terenkripsi.</p>
+<p>Data disimpan di Supabase, layanan database yang kami pakai, di server Singapura. Login dijalankan oleh Google dan Supabase, pembayaran booking oleh Midtrans. Data dikirim lewat sambungan terenkripsi.</p>
 
 <h2>Menghapus akun dan data</h2>
-<p>Player bisa menghapus akunnya di aplikasi: buka ikon akun, pilih <strong>Hapus akun</strong>, lalu ketik HAPUS. Akun, nama, dan kaitan ke akun Google langsung dihapus, dan semua saldo waktu hangus. Catatan transaksi tetap ada di laporan rental tanpa namamu, karena rental membutuhkannya untuk pembukuan.</p>
+<p>Player bisa menghapus akunnya di aplikasi: buka ikon akun, pilih <strong>Hapus akun</strong>, lalu ketik HAPUS. Akun, nama, dan kaitan ke akun Google langsung dihapus, dan semua saldo waktu hangus. Booking yang akan datang dan uang kembali yang belum selesai harus dibereskan dulu. Catatan transaksi tetap ada di laporan rental tanpa namamu, karena rental membutuhkannya untuk pembukuan.</p>
 <p>Owner, operator, dan tamu bisa meminta penghapusan lewat email di bawah.</p>
 <p>Selama akun tidak dihapus, datanya kami simpan supaya saldo dan riwayat tetap ada.</p>
 
